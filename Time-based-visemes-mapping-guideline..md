@@ -18,12 +18,12 @@ One object in the full genre array, for example:
 {
   BF:[ // The genre is Brake Failure
       BF_too_scary_000: [ // this is a timeline for file "BF_too_scary_000"
-                           [85, 2], // at 85ms, the vowel is "i"
-                           [522, 2], // at 522ms, the vowel is "i"
+                           [85, 2], // at 85ms, the vowel is "i".
+                           [522, 2], // at 522ms, the vowel is "i".
                            [728, 4], // at 728ms, the vowel is "u" ...
                            [1250, 0],
                            [1400, 2]
-                        ]
+                        ] // please also making sure this is following the time order.
   ]
 }
 ```
