@@ -14,7 +14,7 @@ One file per genre, and we will use the genre name for the key of the the parent
 Then, We will use the `fileName` for the key in the object, the ms TimeStamp and the Vowel to construct the a 2-element array to hold the timing and vowel letter, and we map the vowel to `0~4` so we can keep the elements in the sub-array always holds the same data type. (As C# is strong typed language unlike Javascript)
 
 One object in the full genre array, for example:
-```JSON
+```JS
 {
   BF:[ // The genre is Brake Failure
       BF_too_scary_000: [ // this is a timeline for file "BF_too_scary_000"
